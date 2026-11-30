@@ -77,3 +77,25 @@ PLC Programming · Ladder Logic · Industrial Automation · HMI/SCADA Developmen
 Project Scope
 
 This project was developed as a personal engineering portfolio project in a software-based simulation environment. No physical industrial equipment was used.
+## SCADA Visualization
+
+### Initial System Condition
+![Initial State](01_initial_state.png)
+
+### Pump 2 Operation
+![Pump 2](02_pump2_water_transfer.png)
+
+### Pump 1 Operation
+![Pump 1](03_pump1_water_transfer.png)
+
+### Automatic Failover
+![Failover](04_overload_failover.png)
+
+### Dry Run Protection
+![Protection](05_dry_run_protection.png)
+
+### Restart Prevention
+![Restart Prevention](06_restart_prevention.png)
+
+### Simulation Reset
+![Simulation Reset](07_simulation_reset.png)
