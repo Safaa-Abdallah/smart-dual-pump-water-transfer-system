@@ -117,11 +117,14 @@ Final regression testing was selective. Physical commissioning and industrial sa
 ## Project Demonstration
 
 Watch the system in operation, including automatic water transfer, filling stop at 80%, pump alternation, fault failover, dry-run protection, and simulation reset.
-## Project Demonstration
-
-## Project Demonstration
-
 [Download and Watch the Project Demonstration Video](./Smart_Dual_Pump_Portfolio_Demo.mov?raw=true)
 ## PLC Source Code
 
 [View or Download PLCopen XML Source Code](./smart_Dual_pump_control.xml)
+## SCADA Project Files
+
+The FUXA SCADA project includes the HMI layout, Modbus TCP configuration, tag mapping, control buttons, and system status indicators.
+
+[Download FUXA SCADA Project](./Smart_Dual_Pump_SCADA_Corrected.json)
+
+The final configuration was statically reviewed. Runtime validation after the final HMI corrections is pending.
