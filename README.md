@@ -101,4 +101,16 @@ This project was developed as a personal engineering portfolio project in a soft
 ![Simulation Reset](07_simulation_reset.png)
 ## Engineering Documentation
 
-[Download the Full Engineering Project Report (PDF)](Smart_Dual_Pump_Engineering_Report.pdf)
+## Project Status
+
+Completed and functionally tested in a software-based simulation environment.
+
+- 53 Ladder Logic rungs
+- 64 PLC variables
+- 19 successful functional test scenarios during development
+- Final automatic filling stop verified at 80%
+- Source tank remaining level: 20%
+- Automatic waiting mode verified
+- PLC and SCADA communication verified
+
+Final regression testing was selective. Physical commissioning and industrial safety certification are outside the project scope.
