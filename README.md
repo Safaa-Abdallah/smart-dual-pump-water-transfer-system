@@ -117,5 +117,6 @@ Final regression testing was selective. Physical commissioning and industrial sa
 ## Project Demonstration
 
 Watch the system in operation, including automatic water transfer, filling stop at 80%, pump alternation, fault failover, dry-run protection, and simulation reset.
+## Project Demonstration
 
-[Watch the Project Demonstration Video](./Smart_Dual_Pump_Portfolio_Demo.mp4)
+[Download and Watch the Project Demonstration Video (MP4)](./Smart_Dual_Pump_Portfolio_Demo.mp4?raw=true)
