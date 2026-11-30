@@ -1,0 +1,2255 @@
+{
+  "devices": {
+    "0": {
+      "id": "0",
+      "name": "FUXA Server",
+      "type": "FuxaServer",
+      "property": {},
+      "polling": 1000,
+      "enabled": true,
+      "tags": {
+        "t_9b3723ec-ebd547b0": {
+          "id": "t_9b3723ec-ebd547b0",
+          "name": "pump_plc Connection Status",
+          "label": "pump_plc Connection Status",
+          "type": "number",
+          "memaddress": "d_1f4d34e1-e65c424e",
+          "daq": {
+            "enabled": false,
+            "interval": 60,
+            "changed": false,
+            "restored": false
+          },
+          "init": "",
+          "sysType": 1
+        }
+      }
+    },
+    "d_1f4d34e1-e65c424e": {
+      "id": "d_1f4d34e1-e65c424e",
+      "name": "pump_plc",
+      "enabled": true,
+      "property": {
+        "address": "127.0.0.1:502",
+        "port": null,
+        "slot": null,
+        "rack": null,
+        "slaveid": "1",
+        "baudrate": 9600,
+        "databits": 8,
+        "stopbits": 1,
+        "parity": "None",
+        "delay": 10,
+        "forceFC16": false,
+        "timeout": 2000
+      },
+      "type": "ModbusTCP",
+      "polling": 1000,
+      "tags": {
+        "t_25e2f7e8-424c49c7": {
+          "id": "t_25e2f7e8-424c49c7",
+          "name": "Start_PB",
+          "type": "Bool",
+          "memaddress": "000000",
+          "address": 1,
+          "divisor": null,
+          "daq": {
+            "enabled": false,
+            "interval": 60,
+            "changed": false,
+            "restored": false
+          },
+          "description": "Start Push Button",
+          "timestamp": 1796049014477
+        },
+        "t_96e2413a-1bdb4953": {
+          "id": "t_96e2413a-1bdb4953",
+          "name": "STOP_PB",
+          "type": "Bool",
+          "memaddress": "000000",
+          "address": 2,
+          "divisor": null,
+          "daq": {
+            "enabled": false,
+            "interval": 60,
+            "changed": false,
+            "restored": false
+          },
+          "description": "Stop Push Button",
+          "timestamp": 1796049014477
+        },
+        "t_5030f706-56e54665": {
+          "id": "t_5030f706-56e54665",
+          "name": "Reset_PB",
+          "type": "Bool",
+          "memaddress": "000000",
+          "address": 3,
+          "divisor": null,
+          "daq": {
+            "enabled": false,
+            "interval": 60,
+            "changed": false,
+            "restored": false
+          },
+          "description": "Fault Reset",
+          "timestamp": 1796049014477
+        },
+        "t_6487ad9a-c4134b40": {
+          "id": "t_6487ad9a-c4134b40",
+          "name": "Auto_Mode",
+          "type": "Bool",
+          "memaddress": "000000",
+          "address": 4,
+          "divisor": null,
+          "daq": {
+            "enabled": false,
+            "interval": 60,
+            "changed": false,
+            "restored": false
+          },
+          "description": "Auto Mode",
+          "timestamp": 1796049014477
+        },
+        "t_10612750-fd8f4aef": {
+          "id": "t_10612750-fd8f4aef",
+          "name": "Source_Tank_Low_Level",
+          "type": "Bool",
+          "memaddress": "000000",
+          "address": 5,
+          "divisor": null,
+          "daq": {
+            "enabled": false,
+            "interval": 60,
+            "changed": false,
+            "restored": false
+          },
+          "description": "Source Tank Low Level",
+          "timestamp": 1796049014477
+        },
+        "t_baffab6a-7d2b4234": {
+          "id": "t_baffab6a-7d2b4234",
+          "name": "Dest_Low_Level",
+          "type": "Bool",
+          "memaddress": "000000",
+          "address": 6,
+          "divisor": null,
+          "daq": {
+            "enabled": false,
+            "interval": 60,
+            "changed": false,
+            "restored": false
+          },
+          "description": "Destination low level",
+          "timestamp": 1796049014477
+        },
+        "t_f5387132-a0644498": {
+          "id": "t_f5387132-a0644498",
+          "name": "Dest_High_Level",
+          "type": "Bool",
+          "memaddress": "000000",
+          "address": 7,
+          "divisor": null,
+          "daq": {
+            "enabled": false,
+            "interval": 60,
+            "changed": false,
+            "restored": false
+          },
+          "description": "Destination High Level",
+          "timestamp": 1796049014477
+        },
+        "t_4ff2c550-12f04924": {
+          "id": "t_4ff2c550-12f04924",
+          "name": "P1_OverLoad",
+          "type": "Bool",
+          "memaddress": "000000",
+          "address": 8,
+          "divisor": null,
+          "daq": {
+            "enabled": false,
+            "interval": 60,
+            "changed": false,
+            "restored": false
+          },
+          "description": "Pump1 OverLoad",
+          "timestamp": 1796049014477
+        },
+        "t_50560354-baea44aa": {
+          "id": "t_50560354-baea44aa",
+          "name": "P2_OverLod",
+          "type": "Bool",
+          "memaddress": "000000",
+          "address": 9,
+          "divisor": null,
+          "daq": {
+            "enabled": false,
+            "interval": 60,
+            "changed": false,
+            "restored": false
+          },
+          "description": "Pump2 OverLoad",
+          "timestamp": 1796049014477
+        },
+        "t_9fc0f83a-58d240cb": {
+          "id": "t_9fc0f83a-58d240cb",
+          "name": "P1_Flow_FB",
+          "type": "Bool",
+          "memaddress": "000000",
+          "address": 10,
+          "divisor": null,
+          "daq": {
+            "enabled": false,
+            "interval": 60,
+            "changed": false,
+            "restored": false
+          },
+          "description": "Pump 1 Flow Feedback",
+          "timestamp": 1796049014477
+        },
+        "t_1216d3a4-883049b6": {
+          "id": "t_1216d3a4-883049b6",
+          "name": "P2_Flow_FB",
+          "type": "Bool",
+          "memaddress": "000000",
+          "address": 11,
+          "divisor": null,
+          "daq": {
+            "enabled": false,
+            "interval": 60,
+            "changed": false,
+            "restored": false
+          },
+          "description": "Pump 2 Flow Feedback",
+          "timestamp": 1796049014477
+        },
+        "t_8fe18e03-42cf4fe4": {
+          "id": "t_8fe18e03-42cf4fe4",
+          "name": "P1_Run_Cmd",
+          "type": "Bool",
+          "memaddress": "000000",
+          "address": 17,
+          "divisor": null,
+          "daq": {
+            "enabled": false,
+            "interval": 60,
+            "changed": false,
+            "restored": false
+          },
+          "description": "Pump 1 Run Command",
+          "timestamp": 1796049014477
+        },
+        "t_884de6b7-51024f22": {
+          "id": "t_884de6b7-51024f22",
+          "name": "P2_Run_Cmd",
+          "type": "Bool",
+          "memaddress": "000000",
+          "address": 18,
+          "divisor": null,
+          "daq": {
+            "enabled": false,
+            "interval": 60,
+            "changed": false,
+            "restored": false
+          },
+          "description": "Pump 2 Run Command",
+          "timestamp": 1796049014477
+        },
+        "t_7aa620f6-11554d69": {
+          "id": "t_7aa620f6-11554d69",
+          "name": "P1_Selected",
+          "type": "Bool",
+          "memaddress": "000000",
+          "address": 19,
+          "divisor": null,
+          "daq": {
+            "enabled": false,
+            "interval": 60,
+            "changed": false,
+            "restored": false
+          },
+          "description": "Pump 1 Selected",
+          "timestamp": 1796049014477
+        },
+        "t_0794112f-a4aa4fae": {
+          "id": "t_0794112f-a4aa4fae",
+          "name": "P2_Selected",
+          "type": "Bool",
+          "memaddress": "000000",
+          "address": 20,
+          "divisor": null,
+          "daq": {
+            "enabled": false,
+            "interval": 60,
+            "changed": false,
+            "restored": false
+          },
+          "description": "Pump 2 Selected",
+          "timestamp": 1796049014477
+        },
+        "t_c2438cef-0b134524": {
+          "id": "t_c2438cef-0b134524",
+          "name": "P1_Available",
+          "type": "Bool",
+          "memaddress": "000000",
+          "address": 21,
+          "divisor": null,
+          "daq": {
+            "enabled": false,
+            "interval": 60,
+            "changed": false,
+            "restored": false
+          },
+          "description": "Pump 1 Available",
+          "timestamp": 1796049014477
+        },
+        "t_73bdba74-a4f6451b": {
+          "id": "t_73bdba74-a4f6451b",
+          "name": "P2_Available",
+          "type": "Bool",
+          "memaddress": "000000",
+          "address": 22,
+          "divisor": null,
+          "daq": {
+            "enabled": false,
+            "interval": 60,
+            "changed": false,
+            "restored": false
+          },
+          "description": "Pump 2 Available",
+          "timestamp": 1796049014477
+        },
+        "t_8f328654-7f99422a": {
+          "id": "t_8f328654-7f99422a",
+          "name": "Duty_P1",
+          "type": "Bool",
+          "memaddress": "000000",
+          "address": 23,
+          "divisor": null,
+          "daq": {
+            "enabled": false,
+            "interval": 60,
+            "changed": false,
+            "restored": false
+          },
+          "description": "Pump 1 Duty",
+          "timestamp": 1796049014477
+        },
+        "t_68a6cb1c-34c94398": {
+          "id": "t_68a6cb1c-34c94398",
+          "name": "Duty_P2",
+          "type": "Bool",
+          "memaddress": "000000",
+          "address": 24,
+          "divisor": null,
+          "daq": {
+            "enabled": false,
+            "interval": 60,
+            "changed": false,
+            "restored": false
+          },
+          "description": "Pump 2 Duty",
+          "timestamp": 1796049014477
+        },
+        "t_efa2c85d-b9644865": {
+          "id": "t_efa2c85d-b9644865",
+          "name": "Low_Level_Trip",
+          "type": "Bool",
+          "memaddress": "000000",
+          "address": 25,
+          "divisor": null,
+          "daq": {
+            "enabled": false,
+            "interval": 60,
+            "changed": false,
+            "restored": false
+          },
+          "description": "Source Low Level Trip",
+          "timestamp": 1796049014477
+        },
+        "t_eb15fafe-d1db4dd0": {
+          "id": "t_eb15fafe-d1db4dd0",
+          "name": "P1_OverLoad_Trip",
+          "type": "Bool",
+          "memaddress": "000000",
+          "address": 26,
+          "divisor": null,
+          "daq": {
+            "enabled": false,
+            "interval": 60,
+            "changed": false,
+            "restored": false
+          },
+          "description": "Pump 1 OverLoad Trip",
+          "timestamp": 1796049014477
+        },
+        "t_f85f5120-319a41b2": {
+          "id": "t_f85f5120-319a41b2",
+          "name": "P2_OverLoad_Trip",
+          "type": "Bool",
+          "memaddress": "000000",
+          "address": 27,
+          "divisor": null,
+          "daq": {
+            "enabled": false,
+            "interval": 60,
+            "changed": false,
+            "restored": false
+          },
+          "description": "Pump 2 OverLoad Trip",
+          "timestamp": 1796049014477
+        },
+        "t_34d43f1b-024a4132": {
+          "id": "t_34d43f1b-024a4132",
+          "name": "P1_Flow_Trip",
+          "type": "Bool",
+          "memaddress": "000000",
+          "address": 28,
+          "divisor": null,
+          "daq": {
+            "enabled": false,
+            "interval": 60,
+            "changed": false,
+            "restored": false
+          },
+          "description": "Pump 1 Flow Trip",
+          "timestamp": 1796049014477
+        },
+        "t_401e9044-4ab644c3": {
+          "id": "t_401e9044-4ab644c3",
+          "name": "P2_Flow_Trip",
+          "type": "Bool",
+          "memaddress": "000000",
+          "address": 29,
+          "divisor": null,
+          "daq": {
+            "enabled": false,
+            "interval": 60,
+            "changed": false,
+            "restored": false
+          },
+          "description": "Pump 2 Flow Trip",
+          "timestamp": 1796049014477
+        },
+        "t_de15e1d1-890f4c5a": {
+          "id": "t_de15e1d1-890f4c5a",
+          "name": "P1_Fault",
+          "type": "Bool",
+          "memaddress": "000000",
+          "address": 30,
+          "divisor": null,
+          "daq": {
+            "enabled": false,
+            "interval": 60,
+            "changed": false,
+            "restored": false
+          },
+          "description": "Pump 1 Fault",
+          "timestamp": 1796049014477
+        },
+        "t_89f3dcc9-dd434759": {
+          "id": "t_89f3dcc9-dd434759",
+          "name": "P2_Fault",
+          "type": "Bool",
+          "memaddress": "000000",
+          "address": 31,
+          "divisor": null,
+          "daq": {
+            "enabled": false,
+            "interval": 60,
+            "changed": false,
+            "restored": false
+          },
+          "description": "Pump 2 Fault",
+          "timestamp": 1796049014477
+        },
+        "t_3e4c0903-df354ddc": {
+          "id": "t_3e4c0903-df354ddc",
+          "name": "General_Alarm",
+          "type": "Bool",
+          "memaddress": "000000",
+          "address": 32,
+          "divisor": null,
+          "daq": {
+            "enabled": false,
+            "interval": 60,
+            "changed": false,
+            "restored": false
+          },
+          "description": "General Alarm",
+          "timestamp": 1796049014477
+        },
+        "t_cf54fbdc-33a14b89": {
+          "id": "t_cf54fbdc-33a14b89",
+          "name": "System_Ready",
+          "type": "Bool",
+          "memaddress": "000000",
+          "address": 33,
+          "divisor": null,
+          "daq": {
+            "enabled": false,
+            "interval": 60,
+            "changed": false,
+            "restored": false
+          },
+          "description": "System Ready",
+          "timestamp": 1796049014477
+        },
+        "t_1170a83f-b1724db6": {
+          "id": "t_1170a83f-b1724db6",
+          "name": "System_Running",
+          "type": "Bool",
+          "memaddress": "000000",
+          "address": 34,
+          "divisor": null,
+          "daq": {
+            "enabled": false,
+            "interval": 60,
+            "changed": false,
+            "restored": false
+          },
+          "description": "System Running",
+          "timestamp": 1796049014477
+        },
+        "t_92060740-6f294373": {
+          "id": "t_92060740-6f294373",
+          "name": "System_Stopped",
+          "type": "Bool",
+          "memaddress": "000000",
+          "address": 35,
+          "divisor": null,
+          "daq": {
+            "enabled": false,
+            "interval": 60,
+            "changed": false,
+            "restored": false
+          },
+          "description": "System Stopped",
+          "timestamp": 1796049014477
+        },
+        "t_b2054db2-9c86457f": {
+          "id": "t_b2054db2-9c86457f",
+          "name": "System_Blocked",
+          "type": "Bool",
+          "memaddress": "000000",
+          "address": 36,
+          "divisor": null,
+          "daq": {
+            "enabled": false,
+            "interval": 60,
+            "changed": false,
+            "restored": false
+          },
+          "description": "System Blocked",
+          "timestamp": 1796049014477
+        },
+        "t_054be33f-0a8c4a23": {
+          "id": "t_054be33f-0a8c4a23",
+          "name": "Auto_Waiting",
+          "type": "Bool",
+          "memaddress": "000000",
+          "address": 37,
+          "divisor": null,
+          "daq": {
+            "enabled": false,
+            "interval": 60,
+            "changed": false,
+            "restored": false
+          },
+          "description": "Auto Waiting",
+          "timestamp": 1796049014477
+        },
+        "t_f8f7a78c-ef5f4c61": {
+          "id": "t_f8f7a78c-ef5f4c61",
+          "name": "Auto_Enable",
+          "type": "Bool",
+          "memaddress": "000000",
+          "address": 38,
+          "divisor": null,
+          "daq": {
+            "enabled": false,
+            "interval": 60,
+            "changed": false,
+            "restored": false
+          },
+          "description": "Auto Enabled",
+          "timestamp": 1796049014477
+        },
+        "t_e9b005a3-ddd14f52": {
+          "id": "t_e9b005a3-ddd14f52",
+          "name": "Dest_Sensor_Fault",
+          "type": "Bool",
+          "memaddress": "000000",
+          "address": 39,
+          "divisor": null,
+          "daq": {
+            "enabled": false,
+            "interval": 60,
+            "changed": false,
+            "restored": false
+          },
+          "description": "Destination Sensor Fault",
+          "timestamp": 1796049014477
+        },
+        "t_a425b7c4-340843dd": {
+          "id": "t_a425b7c4-340843dd",
+          "name": "Filling_Demand",
+          "type": "Bool",
+          "memaddress": "000000",
+          "address": 40,
+          "divisor": null,
+          "daq": {
+            "enabled": false,
+            "interval": 60,
+            "changed": false,
+            "restored": false
+          },
+          "description": "Filling Demand",
+          "timestamp": 1796049014477
+        },
+        "t_a1827ce0-05424bf2": {
+          "id": "t_a1827ce0-05424bf2",
+          "name": "Run_Command",
+          "type": "Bool",
+          "memaddress": "000000",
+          "address": 41,
+          "divisor": null,
+          "daq": {
+            "enabled": false,
+            "interval": 60,
+            "changed": false,
+            "restored": false
+          },
+          "description": null,
+          "timestamp": 1796049014477
+        },
+        "t_ed7328da-401d4b7c": {
+          "id": "t_ed7328da-401d4b7c",
+          "name": "Start_Pulse",
+          "type": "Bool",
+          "memaddress": "000000",
+          "address": 42,
+          "divisor": null,
+          "daq": {
+            "enabled": false,
+            "interval": 60,
+            "changed": false,
+            "restored": false
+          },
+          "description": null,
+          "timestamp": 1796049014477
+        },
+        "t_1db7321c-2c0f40f7": {
+          "id": "t_1db7321c-2c0f40f7",
+          "name": "Start_Previous",
+          "type": "Bool",
+          "memaddress": "000000",
+          "address": 43,
+          "divisor": null,
+          "daq": {
+            "enabled": false,
+            "interval": 60,
+            "changed": false,
+            "restored": false
+          },
+          "description": null,
+          "timestamp": 1796049014477
+        },
+        "t_9b9468e5-aafa461a": {
+          "id": "t_9b9468e5-aafa461a",
+          "name": "Cycle_Start_Pulse",
+          "type": "Bool",
+          "memaddress": "000000",
+          "address": 44,
+          "divisor": null,
+          "daq": {
+            "enabled": false,
+            "interval": 60,
+            "changed": false,
+            "restored": false
+          },
+          "description": null,
+          "timestamp": 1796049014477
+        },
+        "t_8c1db7b7-86604e66": {
+          "id": "t_8c1db7b7-86604e66",
+          "name": "Active_p1",
+          "type": "Bool",
+          "memaddress": "000000",
+          "address": 45,
+          "divisor": null,
+          "daq": {
+            "enabled": false,
+            "interval": 60,
+            "changed": false,
+            "restored": false
+          },
+          "description": null,
+          "timestamp": 1796049014477
+        },
+        "t_9f4aba4a-63574188": {
+          "id": "t_9f4aba4a-63574188",
+          "name": "Source_Level",
+          "type": "Int16",
+          "memaddress": "400000",
+          "address": 1,
+          "divisor": null,
+          "daq": {
+            "enabled": false,
+            "interval": 60,
+            "changed": false,
+            "restored": false
+          },
+          "description": null,
+          "timestamp": 1796049014477
+        },
+        "t_0298606c-c5b54d8c": {
+          "id": "t_0298606c-c5b54d8c",
+          "name": "Dest_Level",
+          "type": "Int16",
+          "memaddress": "400000",
+          "address": 2,
+          "divisor": null,
+          "daq": {
+            "enabled": false,
+            "interval": 60,
+            "changed": false,
+            "restored": false
+          },
+          "description": null,
+          "timestamp": 1796049014477
+        },
+        "t_32dcefc0-3c604507": {
+          "id": "t_32dcefc0-3c604507",
+          "name": "Reset_Simulation",
+          "type": "Bool",
+          "memaddress": "000000",
+          "address": 46,
+          "divisor": null,
+          "daq": {
+            "enabled": false,
+            "interval": 60,
+            "changed": false,
+            "restored": false
+          },
+          "description": null,
+          "timestamp": 1796049014477
+        },
+        "t_1135986d-85a341db": {
+          "id": "t_1135986d-85a341db",
+          "name": "Auto_Level_Sensore",
+          "type": "Bool",
+          "memaddress": "000000",
+          "address": 47,
+          "divisor": null,
+          "daq": {
+            "enabled": false,
+            "interval": 60,
+            "changed": false,
+            "restored": false
+          },
+          "description": null,
+          "timestamp": 1796049014477
+        }
+      }
+    }
+  },
+  "hmi": {
+    "views": [
+      {
+        "id": "v_112474a912-312111",
+        "name": "MainView",
+        "profile": {
+          "width": 1280,
+          "height": 720,
+          "bkcolor": "#1d1a1aff",
+          "margin": 10,
+          "align": "topCenter",
+          "gridType": "fixed",
+          "viewRenderDelay": 0
+        },
+        "items": {
+          "SHE_21d6da02-a4eb4407": {
+            "id": "SHE_21d6da02-a4eb4407",
+            "type": "svg-ext-proceng-tank5",
+            "name": "Destination Tank",
+            "property": {
+              "variableId": "t_0298606c-c5b54d8c",
+              "ranges": [],
+              "events": [],
+              "actions": []
+            },
+            "label": "Proc-Eng",
+            "hide": false,
+            "lock": false
+          },
+          "SHE_c9728e70-88ea48c9": {
+            "id": "SHE_c9728e70-88ea48c9",
+            "type": "svg-ext-proceng-tank5",
+            "name": "Source_Tank",
+            "property": {
+              "variableId": "t_10612750-fd8f4aef",
+              "ranges": [],
+              "events": [],
+              "actions": []
+            },
+            "label": "Proc-Eng",
+            "hide": false,
+            "lock": false
+          },
+          "SHE_d8d40a56-66a34b86": {
+            "id": "SHE_d8d40a56-66a34b86",
+            "type": "svg-ext-shapes-path",
+            "name": "shape_1",
+            "property": null,
+            "label": "Shapes",
+            "hide": false,
+            "lock": false
+          },
+          "SHE_e25f0285-c24e49d4": {
+            "id": "SHE_e25f0285-c24e49d4",
+            "type": "svg-ext-proceng-pipi5",
+            "name": "pump 1",
+            "property": {
+              "variableId": "t_8fe18e03-42cf4fe4",
+              "ranges": [
+                {
+                  "min": 1,
+                  "max": 1,
+                  "color": "#00b050ff",
+                  "type": 2,
+                  "stroke": ""
+                },
+                {
+                  "min": 0,
+                  "max": 0,
+                  "color": "#f2ebebff",
+                  "type": 2,
+                  "stroke": ""
+                }
+              ],
+              "events": [],
+              "actions": []
+            },
+            "label": "Proc-Eng",
+            "hide": false,
+            "lock": false
+          },
+          "SHE_4d7bd2f7-9c3148f8": {
+            "id": "SHE_4d7bd2f7-9c3148f8",
+            "type": "svg-ext-proceng-pipi5",
+            "name": "shape_2",
+            "property": {
+              "variableId": "t_884de6b7-51024f22",
+              "ranges": [
+                {
+                  "min": 1,
+                  "max": 1,
+                  "color": "#00b050ff",
+                  "type": 2,
+                  "stroke": ""
+                },
+                {
+                  "min": 0,
+                  "max": 0,
+                  "color": "#eae5e5ff",
+                  "type": 2,
+                  "stroke": ""
+                }
+              ],
+              "events": [],
+              "actions": []
+            },
+            "label": "Proc-Eng",
+            "hide": false,
+            "lock": false
+          },
+          "SHE_b61d50d2-3221435f": {
+            "id": "SHE_b61d50d2-3221435f",
+            "type": "svg-ext-shapes-path",
+            "name": "shape_2",
+            "property": null,
+            "label": "Shapes",
+            "hide": false,
+            "lock": false
+          },
+          "SHE_dd4b054f-000a4e91": {
+            "id": "SHE_dd4b054f-000a4e91",
+            "type": "svg-ext-shapes-path",
+            "name": "pump 2",
+            "property": {
+              "variableId": "t_884de6b7-51024f22",
+              "ranges": [
+                {
+                  "min": 1,
+                  "max": 1,
+                  "color": "#00b050ff",
+                  "type": 2,
+                  "stroke": ""
+                },
+                {
+                  "min": 0,
+                  "max": 0,
+                  "color": "#eae5e5ff",
+                  "type": 2,
+                  "stroke": ""
+                }
+              ],
+              "events": [],
+              "actions": []
+            },
+            "label": "Shapes",
+            "hide": false,
+            "lock": false
+          },
+          "svg_8b9723ff-0a394cf2": {
+            "id": "svg_8b9723ff-0a394cf2",
+            "type": "svg-ext-shapes-select",
+            "name": "",
+            "property": null,
+            "label": "Shapes",
+            "hide": false,
+            "lock": false
+          },
+          "HXB_0c8b1e74-fe5f4ad5": {
+            "id": "HXB_0c8b1e74-fe5f4ad5",
+            "type": "svg-ext-html_button",
+            "name": "START",
+            "property": {
+              "ranges": [
+                {
+                  "min": 1,
+                  "max": 1,
+                  "color": "#1f874fff",
+                  "type": 2,
+                  "stroke": ""
+                }
+              ],
+              "events": [
+                {
+                  "type": "mousedown",
+                  "action": "onSetValue",
+                  "actparam": "1",
+                  "actoptions": {
+                    "variable": {
+                      "variableId": "t_25e2f7e8-424c49c7",
+                      "variableRaw": {
+                        "id": "t_25e2f7e8-424c49c7",
+                        "name": "Start_PB",
+                        "value": 0,
+                        "type": "Bool",
+                        "memaddress": "000000",
+                        "address": 1,
+                        "divisor": null,
+                        "daq": {
+                          "enabled": false,
+                          "interval": 60,
+                          "changed": false,
+                          "restored": false
+                        },
+                        "description": "Start Push Button",
+                        "timestamp": 1795615829869
+                      }
+                    },
+                    "function": "set"
+                  }
+                },
+                {
+                  "type": "mouseup",
+                  "action": "onSetValue",
+                  "actparam": "0",
+                  "actoptions": {
+                    "variable": {
+                      "variableId": "t_25e2f7e8-424c49c7",
+                      "variableRaw": {
+                        "id": "t_25e2f7e8-424c49c7",
+                        "name": "Start_PB",
+                        "value": 0,
+                        "type": "Bool",
+                        "memaddress": "000000",
+                        "address": 1,
+                        "divisor": null,
+                        "daq": {
+                          "enabled": false,
+                          "interval": 60,
+                          "changed": false,
+                          "restored": false
+                        },
+                        "description": "Start Push Button",
+                        "timestamp": 1795615829869
+                      }
+                    },
+                    "function": "set"
+                  }
+                }
+              ],
+              "actions": [],
+              "text": "START",
+              "variableId": "t_25e2f7e8-424c49c7"
+            },
+            "label": "HtmlButton",
+            "hide": false,
+            "lock": false
+          },
+          "HXB_d64af31d-727542a9": {
+            "id": "HXB_d64af31d-727542a9",
+            "type": "svg-ext-html_button",
+            "name": "STOP",
+            "property": {
+              "ranges": [
+                {
+                  "min": 1,
+                  "max": 1,
+                  "color": "#ff0000ff",
+                  "type": 2,
+                  "stroke": ""
+                }
+              ],
+              "events": [
+                {
+                  "type": "mousedown",
+                  "action": "onSetValue",
+                  "actparam": "1",
+                  "actoptions": {
+                    "function": "set",
+                    "variable": {
+                      "variableId": "t_96e2413a-1bdb4953",
+                      "variableRaw": {
+                        "id": "t_96e2413a-1bdb4953",
+                        "name": "STOP_PB",
+                        "value": 0,
+                        "type": "Bool",
+                        "memaddress": "000000",
+                        "address": 2,
+                        "divisor": null,
+                        "daq": {
+                          "enabled": false,
+                          "interval": 60,
+                          "changed": false,
+                          "restored": false
+                        },
+                        "description": "Stop Push Button",
+                        "timestamp": 1795615829869
+                      }
+                    }
+                  }
+                },
+                {
+                  "type": "mouseup",
+                  "action": "onSetValue",
+                  "actparam": "0",
+                  "actoptions": {
+                    "function": "set",
+                    "variable": {
+                      "variableId": "t_96e2413a-1bdb4953",
+                      "variableRaw": {
+                        "id": "t_96e2413a-1bdb4953",
+                        "name": "STOP_PB",
+                        "value": 0,
+                        "type": "Bool",
+                        "memaddress": "000000",
+                        "address": 2,
+                        "divisor": null,
+                        "daq": {
+                          "enabled": false,
+                          "interval": 60,
+                          "changed": false,
+                          "restored": false
+                        },
+                        "description": "Stop Push Button",
+                        "timestamp": 1795615829869
+                      }
+                    }
+                  }
+                }
+              ],
+              "actions": [],
+              "variableId": "t_96e2413a-1bdb4953"
+            },
+            "label": "HtmlButton",
+            "hide": false,
+            "lock": false
+          },
+          "HXB_a3078b6a-45dd4d2c": {
+            "id": "HXB_a3078b6a-45dd4d2c",
+            "type": "svg-ext-html_button",
+            "name": "RESET",
+            "property": {
+              "ranges": [
+                {
+                  "min": 1,
+                  "max": 1,
+                  "color": "#afb3bee0",
+                  "type": 2,
+                  "stroke": ""
+                }
+              ],
+              "events": [
+                {
+                  "type": "mousedown",
+                  "action": "onSetValue",
+                  "actparam": "1",
+                  "actoptions": {
+                    "function": "set",
+                    "variable": {
+                      "variableId": "t_5030f706-56e54665",
+                      "variableRaw": {
+                        "id": "t_5030f706-56e54665",
+                        "name": "Reset_PB",
+                        "value": 0,
+                        "type": "Bool",
+                        "memaddress": "000000",
+                        "address": 3,
+                        "divisor": null,
+                        "daq": {
+                          "enabled": false,
+                          "interval": 60,
+                          "changed": false,
+                          "restored": false
+                        },
+                        "description": "Fault Reset",
+                        "timestamp": 1795615829869
+                      }
+                    }
+                  }
+                },
+                {
+                  "type": "mouseup",
+                  "action": "onSetValue",
+                  "actparam": "0",
+                  "actoptions": {
+                    "function": "set",
+                    "variable": {
+                      "variableId": "t_5030f706-56e54665",
+                      "variableRaw": {
+                        "id": "t_5030f706-56e54665",
+                        "name": "Reset_PB",
+                        "value": 0,
+                        "type": "Bool",
+                        "memaddress": "000000",
+                        "address": 3,
+                        "divisor": null,
+                        "daq": {
+                          "enabled": false,
+                          "interval": 60,
+                          "changed": false,
+                          "restored": false
+                        },
+                        "description": "Fault Reset",
+                        "timestamp": 1795615829869
+                      }
+                    }
+                  }
+                }
+              ],
+              "actions": [],
+              "variableId": "t_5030f706-56e54665"
+            },
+            "label": "HtmlButton",
+            "hide": false,
+            "lock": false
+          },
+          "HXB_98e63556-895e490f": {
+            "id": "HXB_98e63556-895e490f",
+            "type": "svg-ext-html_button",
+            "name": "AUTO/MAN",
+            "property": {
+              "ranges": [
+                {
+                  "min": 1,
+                  "max": 1,
+                  "color": "#00b050ff",
+                  "type": 2,
+                  "stroke": ""
+                }
+              ],
+              "events": [
+                {
+                  "type": "click",
+                  "action": "onToggleValue",
+                  "actoptions": {
+                    "variable": {
+                      "variableId": "t_6487ad9a-c4134b40",
+                      "variableRaw": {
+                        "id": "t_6487ad9a-c4134b40",
+                        "name": "Auto_Mode",
+                        "value": 0,
+                        "type": "Bool",
+                        "memaddress": "000000",
+                        "address": 4,
+                        "divisor": null,
+                        "daq": {
+                          "enabled": false,
+                          "interval": 60,
+                          "changed": false,
+                          "restored": false
+                        },
+                        "description": "Auto Mode",
+                        "timestamp": 1795615829869
+                      },
+                      "bitmask": null
+                    }
+                  },
+                  "actparam": "1"
+                }
+              ],
+              "actions": [],
+              "variableId": "t_6487ad9a-c4134b40"
+            },
+            "label": "HtmlButton",
+            "hide": false,
+            "lock": false
+          },
+          "svg_a246c079-27c54512": {
+            "id": "svg_a246c079-27c54512",
+            "type": "svg-ext-shapes-circle",
+            "name": "P1_Fault_Lamp",
+            "property": {
+              "variableId": "t_de15e1d1-890f4c5a",
+              "ranges": [
+                {
+                  "min": 1,
+                  "max": 1,
+                  "color": "#ff0000ff",
+                  "type": 2,
+                  "stroke": ""
+                }
+              ],
+              "events": [],
+              "actions": []
+            },
+            "label": "Shapes",
+            "hide": false,
+            "lock": false
+          },
+          "svg_deb16c00-66cf46e5": {
+            "id": "svg_deb16c00-66cf46e5",
+            "type": "svg-ext-shapes-circle",
+            "name": "P2_Fault_Lamp",
+            "property": {
+              "variableId": "t_89f3dcc9-dd434759",
+              "ranges": [
+                {
+                  "min": 1,
+                  "max": 1,
+                  "color": "#ff0000ff",
+                  "type": 2,
+                  "stroke": ""
+                }
+              ],
+              "events": [],
+              "actions": []
+            },
+            "label": "Shapes",
+            "hide": false,
+            "lock": false
+          },
+          "svg_fcc79179-dfd141d3": {
+            "id": "svg_fcc79179-dfd141d3",
+            "type": "svg-ext-shapes-circle",
+            "name": "Dest_Low_LEVEL",
+            "property": {
+              "variableId": "t_baffab6a-7d2b4234",
+              "ranges": [
+                {
+                  "min": 1,
+                  "max": 1,
+                  "color": "#f78946ff",
+                  "type": 2,
+                  "stroke": ""
+                }
+              ],
+              "events": [],
+              "actions": []
+            },
+            "label": "Shapes",
+            "hide": false,
+            "lock": false
+          },
+          "svg_05922237-f3d341f3": {
+            "id": "svg_05922237-f3d341f3",
+            "type": "svg-ext-shapes-circle",
+            "name": "Dest_High_Level",
+            "property": {
+              "variableId": "t_f5387132-a0644498",
+              "ranges": [
+                {
+                  "min": 1,
+                  "max": 1,
+                  "color": "#00b050ff",
+                  "type": 2,
+                  "stroke": ""
+                }
+              ],
+              "events": [],
+              "actions": []
+            },
+            "label": "Shapes",
+            "hide": false,
+            "lock": false
+          },
+          "svg_0a931c1a-88e647d8": {
+            "id": "svg_0a931c1a-88e647d8",
+            "type": "svg-ext-shapes-circle",
+            "name": "Source_Low_Level",
+            "property": {
+              "variableId": "t_10612750-fd8f4aef",
+              "ranges": [
+                {
+                  "min": 1,
+                  "max": 1,
+                  "color": "#ff0000ff",
+                  "type": 2,
+                  "stroke": ""
+                }
+              ],
+              "events": [],
+              "actions": []
+            },
+            "label": "Shapes",
+            "hide": false,
+            "lock": false
+          },
+          "svg_1942cfe3-3d1644a5": {
+            "id": "svg_1942cfe3-3d1644a5",
+            "type": "svg-ext-shapes-circle",
+            "name": "READY",
+            "property": {
+              "variableId": "t_cf54fbdc-33a14b89",
+              "ranges": [
+                {
+                  "min": 1,
+                  "max": 1,
+                  "color": "#00b050ff",
+                  "type": 2,
+                  "stroke": ""
+                },
+                {
+                  "min": 0,
+                  "max": 0,
+                  "color": "#afa5a5ff",
+                  "type": 2,
+                  "stroke": ""
+                }
+              ],
+              "events": [],
+              "actions": []
+            },
+            "label": "Shapes",
+            "hide": false,
+            "lock": false
+          },
+          "svg_cc87dabc-4d20448e": {
+            "id": "svg_cc87dabc-4d20448e",
+            "type": "svg-ext-shapes-circle",
+            "name": "RUNNING",
+            "property": {
+              "variableId": "t_1170a83f-b1724db6",
+              "ranges": [
+                {
+                  "min": 1,
+                  "max": 1,
+                  "color": "#00b050ff",
+                  "type": 2,
+                  "stroke": ""
+                },
+                {
+                  "min": 0,
+                  "max": 0,
+                  "color": "#878080ff",
+                  "type": 2,
+                  "stroke": ""
+                }
+              ],
+              "events": [],
+              "actions": []
+            },
+            "label": "Shapes",
+            "hide": false,
+            "lock": false
+          },
+          "svg_90948687-f0cd4910": {
+            "id": "svg_90948687-f0cd4910",
+            "type": "svg-ext-shapes-circle",
+            "name": "STOPPED",
+            "property": {
+              "variableId": "t_92060740-6f294373",
+              "ranges": [
+                {
+                  "min": 1,
+                  "max": 1,
+                  "color": "#ffff00ff",
+                  "type": 2,
+                  "stroke": ""
+                },
+                {
+                  "min": 0,
+                  "max": 0,
+                  "color": "#8f8585ff",
+                  "type": 2,
+                  "stroke": ""
+                }
+              ],
+              "events": [],
+              "actions": []
+            },
+            "label": "Shapes",
+            "hide": false,
+            "lock": false
+          },
+          "svg_3b6839b8-ca7443c6": {
+            "id": "svg_3b6839b8-ca7443c6",
+            "type": "svg-ext-shapes-circle",
+            "name": "BLOCKED",
+            "property": {
+              "variableId": "t_b2054db2-9c86457f",
+              "ranges": [
+                {
+                  "min": 1,
+                  "max": 1,
+                  "color": "#ff0000ff",
+                  "type": 2,
+                  "stroke": ""
+                },
+                {
+                  "min": 0,
+                  "max": 0,
+                  "color": "#ad9999ff",
+                  "type": 2,
+                  "stroke": ""
+                }
+              ],
+              "events": [],
+              "actions": []
+            },
+            "label": "Shapes",
+            "hide": false,
+            "lock": false
+          },
+          "svg_491ecfbc-ca834a8b": {
+            "id": "svg_491ecfbc-ca834a8b",
+            "type": "svg-ext-shapes-circle",
+            "name": "ALARM",
+            "property": {
+              "variableId": "t_3e4c0903-df354ddc",
+              "ranges": [
+                {
+                  "min": 1,
+                  "max": 1,
+                  "color": "#ff0000ff",
+                  "type": 2,
+                  "stroke": ""
+                },
+                {
+                  "min": 0,
+                  "max": 0,
+                  "color": "#c4ababff",
+                  "type": 2,
+                  "stroke": ""
+                }
+              ],
+              "events": [],
+              "actions": []
+            },
+            "label": "Shapes",
+            "hide": false,
+            "lock": false
+          },
+          "svg_60d2accb-981d4828": {
+            "id": "svg_60d2accb-981d4828",
+            "type": "svg-ext-shapes-circle",
+            "name": "P1 DUTY",
+            "property": {
+              "variableId": "t_8f328654-7f99422a",
+              "ranges": [
+                {
+                  "min": 1,
+                  "max": 1,
+                  "color": "#00b050ff",
+                  "type": 2,
+                  "stroke": ""
+                },
+                {
+                  "min": 0,
+                  "max": 0,
+                  "color": "#817272ff",
+                  "type": 2,
+                  "stroke": ""
+                }
+              ],
+              "events": [],
+              "actions": []
+            },
+            "label": "Shapes",
+            "hide": false,
+            "lock": false
+          },
+          "svg_48956dbc-5e8b4e11": {
+            "id": "svg_48956dbc-5e8b4e11",
+            "type": "svg-ext-shapes-circle",
+            "name": "P2 DUTY",
+            "property": {
+              "variableId": "t_68a6cb1c-34c94398",
+              "ranges": [
+                {
+                  "min": 1,
+                  "max": 1,
+                  "color": "#00b050ff",
+                  "type": 2,
+                  "stroke": ""
+                },
+                {
+                  "min": 0,
+                  "max": 0,
+                  "color": "#a79999ff",
+                  "type": 2,
+                  "stroke": ""
+                }
+              ],
+              "events": [],
+              "actions": []
+            },
+            "label": "Shapes",
+            "hide": false,
+            "lock": false
+          },
+          "svg_21a9fbd2-e7244a5d": {
+            "id": "svg_21a9fbd2-e7244a5d",
+            "type": "svg-ext-shapes-circle",
+            "name": "AUTO ENABLED",
+            "property": {
+              "variableId": "t_f8f7a78c-ef5f4c61",
+              "ranges": [
+                {
+                  "min": 1,
+                  "max": 1,
+                  "color": "#00b050ff",
+                  "type": 2,
+                  "stroke": ""
+                },
+                {
+                  "min": 0,
+                  "max": 0,
+                  "color": "#af9f9fff",
+                  "type": 2,
+                  "stroke": ""
+                }
+              ],
+              "events": [],
+              "actions": []
+            },
+            "label": "Shapes",
+            "hide": false,
+            "lock": false
+          },
+          "svg_3a9ce849-c08a421e": {
+            "id": "svg_3a9ce849-c08a421e",
+            "type": "svg-ext-shapes-circle",
+            "name": "AUTO WAITING",
+            "property": {
+              "variableId": "t_054be33f-0a8c4a23",
+              "ranges": [
+                {
+                  "min": 1,
+                  "max": 1,
+                  "color": "#002060ff",
+                  "type": 2,
+                  "stroke": ""
+                },
+                {
+                  "min": 0,
+                  "max": 0,
+                  "color": "#978a8aff",
+                  "type": 2,
+                  "stroke": ""
+                }
+              ],
+              "events": [],
+              "actions": []
+            },
+            "label": "Shapes",
+            "hide": false,
+            "lock": false
+          },
+          "svg_ffa1c2de-a3524b7f": {
+            "id": "svg_ffa1c2de-a3524b7f",
+            "type": "svg-ext-shapes-rect",
+            "name": "SOURCE LOW LEVEL",
+            "property": {
+              "variableId": "t_10612750-fd8f4aef",
+              "ranges": [
+                {
+                  "min": 1,
+                  "max": 1,
+                  "color": "#ff3a00ff",
+                  "type": 2,
+                  "stroke": ""
+                }
+              ],
+              "events": [
+                {
+                  "type": "click",
+                  "action": "onToggleValue",
+                  "actoptions": {
+                    "variable": {
+                      "variableId": "t_10612750-fd8f4aef",
+                      "variableRaw": {
+                        "id": "t_10612750-fd8f4aef",
+                        "name": "Source_Tank_Low_Level",
+                        "value": 0,
+                        "type": "Bool",
+                        "memaddress": "000000",
+                        "address": 5,
+                        "divisor": null,
+                        "daq": {
+                          "enabled": false,
+                          "interval": 60,
+                          "changed": false,
+                          "restored": false
+                        },
+                        "description": "Source Tank Low Level",
+                        "timestamp": 1795615829869
+                      },
+                      "bitmask": null
+                    }
+                  }
+                }
+              ],
+              "actions": []
+            },
+            "label": "Shapes",
+            "hide": false,
+            "lock": false
+          },
+          "svg_ca402fef-e9f942ef": {
+            "id": "svg_ca402fef-e9f942ef",
+            "type": "svg-ext-shapes-rect",
+            "name": "DEST LOW",
+            "property": {
+              "variableId": "t_baffab6a-7d2b4234",
+              "ranges": [
+                {
+                  "min": 1,
+                  "max": 1,
+                  "color": "#ff2700ff",
+                  "type": 2,
+                  "stroke": ""
+                }
+              ],
+              "events": [
+                {
+                  "type": "click",
+                  "action": "onToggleValue",
+                  "actoptions": {
+                    "variable": {
+                      "variableId": "t_baffab6a-7d2b4234",
+                      "variableRaw": {
+                        "id": "t_baffab6a-7d2b4234",
+                        "name": "Dest_Low_Level",
+                        "value": 0,
+                        "type": "Bool",
+                        "memaddress": "000000",
+                        "address": 6,
+                        "divisor": null,
+                        "daq": {
+                          "enabled": false,
+                          "interval": 60,
+                          "changed": false,
+                          "restored": false
+                        },
+                        "description": "Destination low level",
+                        "timestamp": 1795615829869
+                      },
+                      "bitmask": null
+                    }
+                  }
+                }
+              ],
+              "actions": []
+            },
+            "label": "Shapes",
+            "hide": false,
+            "lock": false
+          },
+          "svg_cde734fd-1c3e4cae": {
+            "id": "svg_cde734fd-1c3e4cae",
+            "type": "svg-ext-shapes-rect",
+            "name": "DEST HIGH",
+            "property": {
+              "variableId": "t_f5387132-a0644498",
+              "ranges": [
+                {
+                  "min": 1,
+                  "max": 1,
+                  "color": "#ff4d00ff",
+                  "type": 2,
+                  "stroke": ""
+                }
+              ],
+              "events": [],
+              "actions": []
+            },
+            "label": "Shapes",
+            "hide": false,
+            "lock": false
+          },
+          "svg_e62b1b55-9b5b4519": {
+            "id": "svg_e62b1b55-9b5b4519",
+            "type": "svg-ext-shapes-rect",
+            "name": "P1 OVERLOAD",
+            "property": {
+              "variableId": "t_4ff2c550-12f04924",
+              "ranges": [
+                {
+                  "min": 1,
+                  "max": 1,
+                  "color": "#ff0000ff",
+                  "type": 2,
+                  "stroke": ""
+                }
+              ],
+              "events": [
+                {
+                  "type": "click",
+                  "action": "onToggleValue",
+                  "actoptions": {
+                    "variable": {
+                      "variableId": "t_4ff2c550-12f04924",
+                      "variableRaw": {
+                        "id": "t_4ff2c550-12f04924",
+                        "name": "P1_OverLoad",
+                        "value": 0,
+                        "type": "Bool",
+                        "memaddress": "000000",
+                        "address": 8,
+                        "divisor": null,
+                        "daq": {
+                          "enabled": false,
+                          "interval": 60,
+                          "changed": false,
+                          "restored": false
+                        },
+                        "description": "Pump1 OverLoad",
+                        "timestamp": 1795615829869
+                      },
+                      "bitmask": null
+                    }
+                  }
+                }
+              ],
+              "actions": []
+            },
+            "label": "Shapes",
+            "hide": false,
+            "lock": false
+          },
+          "svg_1658ef36-5b044053": {
+            "id": "svg_1658ef36-5b044053",
+            "type": "svg-ext-shapes-rect",
+            "name": "P2 OVERLOAD",
+            "property": {
+              "variableId": "t_50560354-baea44aa",
+              "ranges": [
+                {
+                  "min": 1,
+                  "max": 1,
+                  "color": "#ff0000ff",
+                  "type": 2,
+                  "stroke": ""
+                }
+              ],
+              "events": [
+                {
+                  "type": "click",
+                  "action": "onToggleValue",
+                  "actoptions": {
+                    "variable": {
+                      "variableId": "t_50560354-baea44aa",
+                      "variableRaw": {
+                        "id": "t_50560354-baea44aa",
+                        "name": "P2_OverLod",
+                        "value": 0,
+                        "type": "Bool",
+                        "memaddress": "000000",
+                        "address": 9,
+                        "divisor": null,
+                        "daq": {
+                          "enabled": false,
+                          "interval": 60,
+                          "changed": false,
+                          "restored": false
+                        },
+                        "description": "Pump2 OverLoad",
+                        "timestamp": 1795615829869
+                      },
+                      "bitmask": null
+                    }
+                  }
+                }
+              ],
+              "actions": []
+            },
+            "label": "Shapes",
+            "hide": false,
+            "lock": false
+          },
+          "svg_73815902-04ae48ef": {
+            "id": "svg_73815902-04ae48ef",
+            "type": "svg-ext-shapes-rect",
+            "name": "P1 FLOW",
+            "property": {
+              "variableId": "t_9fc0f83a-58d240cb",
+              "ranges": [
+                {
+                  "min": 1,
+                  "max": 1,
+                  "color": "#00b050ff",
+                  "type": 2,
+                  "stroke": ""
+                }
+              ],
+              "events": [
+                {
+                  "type": "click",
+                  "action": "onToggleValue",
+                  "actoptions": {
+                    "variable": {
+                      "variableId": "t_9fc0f83a-58d240cb",
+                      "variableRaw": {
+                        "id": "t_9fc0f83a-58d240cb",
+                        "name": "P1_Flow_FB",
+                        "value": 0,
+                        "type": "Bool",
+                        "memaddress": "000000",
+                        "address": 10,
+                        "divisor": null,
+                        "daq": {
+                          "enabled": false,
+                          "interval": 60,
+                          "changed": false,
+                          "restored": false
+                        },
+                        "description": "Pump 1 Flow Feedback",
+                        "timestamp": 1795615829869
+                      },
+                      "bitmask": null
+                    }
+                  }
+                }
+              ],
+              "actions": []
+            },
+            "label": "Shapes",
+            "hide": false,
+            "lock": false
+          },
+          "svg_5d05a1a2-c8684e83": {
+            "id": "svg_5d05a1a2-c8684e83",
+            "type": "svg-ext-shapes-rect",
+            "name": "P2 FLOW",
+            "property": {
+              "variableId": "t_1216d3a4-883049b6",
+              "ranges": [
+                {
+                  "min": 1,
+                  "max": 1,
+                  "color": "#00b050ff",
+                  "type": 2,
+                  "stroke": ""
+                }
+              ],
+              "events": [
+                {
+                  "type": "click",
+                  "action": "onToggleValue",
+                  "actoptions": {
+                    "variable": {
+                      "variableId": "t_1216d3a4-883049b6",
+                      "variableRaw": {
+                        "id": "t_1216d3a4-883049b6",
+                        "name": "P2_Flow_FB",
+                        "value": 0,
+                        "type": "Bool",
+                        "memaddress": "000000",
+                        "address": 11,
+                        "divisor": null,
+                        "daq": {
+                          "enabled": false,
+                          "interval": 60,
+                          "changed": false,
+                          "restored": false
+                        },
+                        "description": "Pump 2 Flow Feedback",
+                        "timestamp": 1795615829869
+                      },
+                      "bitmask": null
+                    }
+                  }
+                }
+              ],
+              "actions": []
+            },
+            "label": "Shapes",
+            "hide": false,
+            "lock": false
+          },
+          "svg_ad7fbb5f-ec0f45ba": {
+            "id": "svg_ad7fbb5f-ec0f45ba",
+            "type": "svg-ext-shapes-select",
+            "name": "Dest_High_Level",
+            "property": {
+              "variableId": "t_f5387132-a0644498",
+              "ranges": [
+                {
+                  "min": 1,
+                  "max": 1,
+                  "color": "#c02f00ff",
+                  "type": 2,
+                  "stroke": ""
+                }
+              ],
+              "events": [
+                {
+                  "type": "click",
+                  "action": "onToggleValue",
+                  "actoptions": {
+                    "variable": {
+                      "variableId": "t_f5387132-a0644498",
+                      "variableRaw": {
+                        "id": "t_f5387132-a0644498",
+                        "name": "Dest_High_Level",
+                        "value": 0,
+                        "type": "Bool",
+                        "memaddress": "000000",
+                        "address": 7,
+                        "divisor": null,
+                        "daq": {
+                          "enabled": false,
+                          "interval": 60,
+                          "changed": false,
+                          "restored": false
+                        },
+                        "description": "Destination High Level",
+                        "timestamp": 1795705030943
+                      },
+                      "bitmask": null
+                    }
+                  }
+                }
+              ],
+              "actions": []
+            },
+            "label": "Shapes",
+            "hide": false,
+            "lock": false
+          },
+          "svg_ea6e4a3f-d11247bb": {
+            "id": "svg_ea6e4a3f-d11247bb",
+            "type": "svg-ext-shapes-select",
+            "name": "System_Running",
+            "property": {
+              "variableId": "t_1170a83f-b1724db6",
+              "ranges": [
+                {
+                  "min": 1,
+                  "max": 1,
+                  "color": "#00b050ff",
+                  "type": 2,
+                  "stroke": ""
+                },
+                {
+                  "min": 0,
+                  "max": 0,
+                  "color": "#292f2cff",
+                  "type": 2,
+                  "stroke": ""
+                }
+              ],
+              "events": [],
+              "actions": []
+            },
+            "label": "Shapes",
+            "hide": false,
+            "lock": false
+          },
+          "GXP_af274089-763d4c63": {
+            "id": "GXP_af274089-763d4c63",
+            "type": "svg-ext-gauge_progress",
+            "name": "progress_3",
+            "property": {
+              "ranges": [
+                {
+                  "min": 0,
+                  "max": 100,
+                  "color": "#002060ff",
+                  "type": 2,
+                  "style": [
+                    true,
+                    true
+                  ],
+                  "stroke": "#eeece1ff"
+                }
+              ],
+              "events": [],
+              "actions": [],
+              "variableId": "t_9f4aba4a-63574188"
+            },
+            "label": "HtmlProgress",
+            "hide": false,
+            "lock": false
+          },
+          "GXP_8179ae28-dcaf4a76": {
+            "id": "GXP_8179ae28-dcaf4a76",
+            "type": "svg-ext-gauge_progress",
+            "name": "progress_4",
+            "property": {
+              "ranges": [
+                {
+                  "min": 0,
+                  "max": 100,
+                  "color": "#002060ff",
+                  "type": 2,
+                  "style": [
+                    true,
+                    true
+                  ],
+                  "stroke": "#eeece1ff"
+                }
+              ],
+              "events": [],
+              "actions": [],
+              "variableId": "t_0298606c-c5b54d8c"
+            },
+            "label": "HtmlProgress",
+            "hide": false,
+            "lock": false
+          },
+          "HXB_1aaf5a14-253344d2": {
+            "id": "HXB_1aaf5a14-253344d2",
+            "type": "svg-ext-html_button",
+            "name": "Reset Simulation",
+            "property": {
+              "variableId": "t_32dcefc0-3c604507",
+              "ranges": [
+                {
+                  "min": 1,
+                  "max": 1,
+                  "color": "#818d9bff",
+                  "type": 2,
+                  "stroke": ""
+                }
+              ],
+              "events": [
+                {
+                  "type": "mousedown",
+                  "action": "onSetValue",
+                  "actparam": "1",
+                  "actoptions": {
+                    "variable": {
+                      "variableId": "t_32dcefc0-3c604507",
+                      "variableRaw": {
+                        "id": "t_32dcefc0-3c604507",
+                        "name": "Reset_Simulation",
+                        "value": 0,
+                        "type": "Bool",
+                        "memaddress": "000000",
+                        "address": 46,
+                        "divisor": null,
+                        "daq": {
+                          "enabled": false,
+                          "interval": 60,
+                          "changed": false,
+                          "restored": false
+                        },
+                        "description": null,
+                        "timestamp": 1795998454514
+                      }
+                    },
+                    "function": "set"
+                  }
+                },
+                {
+                  "type": "mouseup",
+                  "action": "onSetValue",
+                  "actparam": "0",
+                  "actoptions": {
+                    "function": "set",
+                    "variable": {
+                      "variableId": "t_32dcefc0-3c604507",
+                      "variableRaw": {
+                        "id": "t_32dcefc0-3c604507",
+                        "name": "Reset_Simulation",
+                        "value": 0,
+                        "type": "Bool",
+                        "memaddress": "000000",
+                        "address": 46,
+                        "divisor": null,
+                        "daq": {
+                          "enabled": false,
+                          "interval": 60,
+                          "changed": false,
+                          "restored": false
+                        },
+                        "description": null,
+                        "timestamp": 1795998454514
+                      }
+                    }
+                  }
+                }
+              ],
+              "actions": []
+            },
+            "label": "HtmlButton",
+            "hide": false,
+            "lock": false
+          },
+          "HXB_f4111122-000747b9": {
+            "id": "HXB_f4111122-000747b9",
+            "type": "svg-ext-html_button",
+            "name": "AUTO/MANUAL",
+            "property": {
+              "variableId": "t_1135986d-85a341db",
+              "ranges": [
+                {
+                  "min": 1,
+                  "max": 1,
+                  "color": "#00b050ff",
+                  "type": 2,
+                  "stroke": ""
+                }
+              ],
+              "events": [
+                {
+                  "type": "click",
+                  "action": "onToggleValue",
+                  "actoptions": {
+                    "variable": {
+                      "variableId": "t_1135986d-85a341db",
+                      "variableRaw": {
+                        "id": "t_1135986d-85a341db",
+                        "name": "Auto_Level_Sensore",
+                        "type": "Bool",
+                        "memaddress": "000000",
+                        "address": 47,
+                        "divisor": null,
+                        "daq": {
+                          "enabled": false,
+                          "interval": 60,
+                          "changed": false,
+                          "restored": false
+                        },
+                        "description": null
+                      },
+                      "bitmask": null
+                    }
+                  }
+                }
+              ],
+              "actions": [],
+              "text": ""
+            },
+            "label": "HtmlButton",
+            "hide": false,
+            "lock": false
+          },
+          "VAL_482b8b0e-afca448d": {
+            "id": "VAL_482b8b0e-afca448d",
+            "type": "svg-ext-value",
+            "name": "output_1",
+            "property": {
+              "variableId": "t_9f4aba4a-63574188",
+              "ranges": [
+                {
+                  "min": 20,
+                  "max": 80,
+                  "text": "%",
+                  "textId": null,
+                  "color": "",
+                  "type": 1,
+                  "stroke": "",
+                  "fractionDigitsId": null
+                }
+              ],
+              "events": [],
+              "actions": []
+            },
+            "label": "Value",
+            "hide": false,
+            "lock": false
+          },
+          "VAL_408bebcb-cdba4671": {
+            "id": "VAL_408bebcb-cdba4671",
+            "type": "svg-ext-value",
+            "name": "output_2",
+            "property": {
+              "variableId": "t_0298606c-c5b54d8c",
+              "ranges": [
+                {
+                  "min": 20,
+                  "max": 80,
+                  "text": "%",
+                  "textId": null,
+                  "color": "",
+                  "type": 1,
+                  "stroke": "",
+                  "fractionDigitsId": null
+                }
+              ],
+              "events": [],
+              "actions": []
+            },
+            "label": "Value",
+            "hide": false,
+            "lock": false
+          }
+        },
+        "variables": {},
+        "svgcontent": "<svg width=\"1280\" height=\"720\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:svg=\"http://www.w3.org/2000/svg\" xmlns:html=\"http://www.w3.org/1999/xhtml\">\n <filter height=\"200\" width=\"200\" y=\"-3\" x=\"-3\" id=\"blur-filter\">\n  <feGaussianBlur stdDeviation=\"3\"/>\n </filter>\n <g>\n  <title>Layer 1</title>\n  <g data-name=\"Destination Tank\" id=\"SHE_21d6da02-a4eb4407\" type=\"svg-ext-proceng-tank5\" fill=\"#FFFFFF\" font-size=\"14\" font-family=\"sans-serif\" text-anchor=\"middle\" stroke=\"#000000\">\n   <path id=\"SHE_c80239e7-b60f4830\" d=\"M650,202.60126L650,376.2198C650,385.43674 627.84875,392.91053 600.5,392.91053C573.15125,392.91053 551,385.43674 551,376.2198L551,202.60126C551,193.38432 573.15125,185.91053 600.5,185.91053C627.84875,185.91053 650,193.38432 650,202.60126zM551,202.60126L650,202.60126M551,376.2198L650,376.2198\" stroke=\"null\"/>\n  </g>\n  <g data-name=\"Source_Tank\" stroke=\"#000000\" type=\"svg-ext-proceng-tank5\" fill=\"#F9F9F9\" font-size=\"14\" font-family=\"sans-serif\" text-anchor=\"middle\" id=\"SHE_c9728e70-88ea48c9\">\n   <path data-name=\"shape_1\" fill=\"#F9F9F9\" stroke=\"null\" d=\"M249.5,203.19073L249.5,376.80927C249.5,386.02621 227.34875,393.5 200,393.5C172.65125,393.5 150.5,386.02621 150.5,376.80927L150.5,203.19073C150.5,193.97379 172.65125,186.5 200,186.5C227.34875,186.5 249.5,193.97379 249.5,203.19073zM150.5,203.19073L249.5,203.19073M150.5,376.80927L249.5,376.80927\" id=\"SHE_d8d40a56-66a34b86\"/>\n  </g>\n  <g data-name=\"pump 1\" id=\"SHE_e25f0285-c24e49d4\" type=\"svg-ext-proceng-pipi5\" fill=\"#FFFFFF\" font-size=\"14\" font-family=\"sans-serif\" text-anchor=\"middle\" stroke=\"#000000\" transform=\"rotate(179 385.99999999999994,232.00000000000003) \">\n   <path id=\"SHE_222678fb-12e8431a\" d=\"M411,232A25,27 0 0 1 386,259A25,27 0 0 1 361,232A25,27 0 0 1 386,205A25,27 0 0 1 411,232\" stroke=\"null\"/>\n   <path id=\"SHE_b8c57445-25944e18\" d=\"M401,210.4L361,232L401,253.6\" stroke=\"null\"/>\n  </g>\n  <g data-name=\"shape_2\" transform=\"rotate(-2 392.4999999999992,323.5000305175774) \" type=\"svg-ext-proceng-pipi5\" fill=\"#FFFFFF\" font-size=\"14\" font-family=\"sans-serif\" text-anchor=\"middle\" id=\"SHE_4d7bd2f7-9c3148f8\" stroke=\"#000000\">\n   <path data-name=\"shape_2\" d=\"M416,323.5A23.5,25.5 0 0 1 392.5,349A23.5,25.5 0 0 1 369,323.5A23.5,25.5 0 0 1 392.5,298A23.5,25.5 0 0 1 416,323.5\" id=\"SHE_b61d50d2-3221435f\" stroke=\"null\" transform=\"rotate(-181 392.5,323.5) \"/>\n   <path data-name=\"pump 2\" d=\"M415.99937,303.01798L378.39937,323.41798L415.99937,343.81798\" id=\"SHE_dd4b054f-000a4e91\" stroke=\"null\" transform=\"rotate(-181 397.19937133789057,323.41796875) \" fill=\"#FFFFFF\"/>\n  </g>\n  <line fill=\"none\" stroke=\"#E6E6E6\" x1=\"250\" y1=\"336\" x2=\"287\" y2=\"336\" id=\"svg_445932d4-453e43ea\" stroke-width=\"5\"/>\n  <line fill=\"none\" stroke=\"#ECECEC\" x1=\"289\" y1=\"338\" x2=\"288\" y2=\"229\" id=\"svg_8b9723ff-0a394cf2\" stroke-width=\"5\"/>\n  <line fill=\"none\" stroke=\"#E6E6E6\" x1=\"292\" y1=\"324\" x2=\"367\" y2=\"326\" id=\"svg_5cbb3d1c-e3a44c06\" stroke-width=\"5\"/>\n  <line fill=\"none\" stroke=\"#E6E6E6\" x1=\"289\" y1=\"231\" x2=\"362\" y2=\"228\" id=\"svg_e227a549-d9804292\" stroke-width=\"5\"/>\n  <line fill=\"none\" x1=\"551\" y1=\"205\" x2=\"503\" y2=\"204\" id=\"svg_2d5bb87e-788c4010\" stroke-width=\"5\" stroke=\"#E6E6E6\"/>\n  <line fill=\"none\" stroke=\"#E6E6E6\" x1=\"501\" y1=\"198\" x2=\"499\" y2=\"324\" id=\"svg_3f53c8d6-9278498a\" stroke-width=\"5\"/>\n  <line fill=\"none\" stroke=\"#E6E6E6\" x1=\"412\" y1=\"324\" x2=\"498\" y2=\"321\" id=\"svg_898bb043-767e4812\" stroke-width=\"5\"/>\n  <line fill=\"none\" stroke=\"#E6E6E6\" x1=\"411\" y1=\"235\" x2=\"497\" y2=\"233\" id=\"svg_dc97c50b-150c4c46\" stroke-width=\"5\"/>\n  <line fill=\"none\" stroke=\"#000000\" x1=\"331\" y1=\"141\" x2=\"332\" y2=\"141\" id=\"svg_32c8a67b-fc3f478d\"/>\n  <text fill=\"#ECECEC\" stroke=\"#ECECEC\" stroke-width=\"0\" x=\"422\" y=\"55\" id=\"svg_5f67d347-c1304a47\" font-size=\"25\" font-family=\"sans-serif\" text-anchor=\"middle\" xml:space=\"preserve\">SMART DUAL_PUMP WATER TRANSFER SYSTEM</text>\n  <text fill=\"#F9F9F9\" stroke-width=\"0\" x=\"351\" y=\"243\" id=\"svg_32838c0a-33d84f12\" font-size=\"17\" font-family=\"sans-serif\" text-anchor=\"middle\" xml:space=\"preserve\" transform=\"matrix(0.6279069781303406,0,0,1.0689655542373657,122.04651117324829,-10.00000536441803) \" stroke=\"#ECECEC\">PUMP1</text>\n  <text fill=\"#F9F9F9\" stroke-width=\"0\" x=\"370\" y=\"262\" id=\"svg_5fa916df-d61f4cb6\" font-size=\"17\" font-family=\"sans-serif\" text-anchor=\"middle\" xml:space=\"preserve\" transform=\"matrix(0.6271186470985413,0,0,1.315789461135864,119.15254133939743,8.000003099441528) \" stroke=\"#ECECEC\">PUMP2</text>\n  <text fill=\"#F9F9F9\" stroke=\"#ECECEC\" stroke-width=\"0\" x=\"193\" y=\"180\" id=\"svg_4913ca6f-7aa047bb\" font-size=\"17\" font-family=\"sans-serif\" text-anchor=\"middle\" xml:space=\"preserve\">SOURCE TANK</text>\n  <text fill=\"#F9F9F9\" stroke-width=\"0\" x=\"610\" y=\"176\" id=\"svg_8b1a54ba-813447ce\" font-size=\"17\" font-family=\"sans-serif\" text-anchor=\"middle\" xml:space=\"preserve\" stroke=\"#ECECEC\">DESTINATION TANK</text>\n  <g id=\"HXB_0c8b1e74-fe5f4ad5\" type=\"svg-ext-html_button\" fill=\"rgba(0, 0, 0, 0)\" stroke=\"rgba(0, 0, 0, 0)\">\n   <rect stroke-width=\"0\" x=\"45\" y=\"443\" width=\"60\" height=\"50\" id=\"svg_93e6ffbf-c3a64c85\"/>\n   <foreignObject x=\"45\" y=\"443\" height=\"50\" width=\"60\" id=\"H-HXB_8404818e-bb00481f\">\n    <BUTTON fill=\"#0E3C19\" style=\"width: calc(100% - 6px); height: calc(100% - 6px); text-align: center; color: rgb(230, 230, 230); font-size: 14px; font-family: sans-serif; vector-effect: non-scaling-stroke; background-color: rgb(14, 60, 25);\" class=\"md-btn  md-btn-raised\" id=\"B-HXB_8404818e-bb00481f\">START</BUTTON>\n   </foreignObject>\n  </g>\n  <g type=\"svg-ext-html_button\" fill=\"rgba(0, 0, 0, 0)\" stroke=\"rgba(0, 0, 0, 0)\" id=\"HXB_d64af31d-727542a9\">\n   <rect stroke-width=\"0\" x=\"124\" y=\"446\" width=\"60\" height=\"50\" id=\"svg_33f38a82-6e6e46d9\"/>\n   <foreignObject x=\"124\" y=\"446\" height=\"50\" width=\"60\" id=\"H-HXB_64064ad0-624a4654\">\n    <BUTTON fill=\"#96242F\" id=\"B-HXB_09496ac0-137f4d2a\" style=\"width: calc(100% - 6px); height: calc(100% - 6px); text-align: center; color: rgb(230, 230, 230); font-size: 14px; font-family: sans-serif; vector-effect: non-scaling-stroke; background-color: rgb(150, 36, 47);\" class=\"md-btn  md-btn-raised\">STOP</BUTTON>\n   </foreignObject>\n  </g>\n  <g type=\"svg-ext-html_button\" fill=\"rgba(0, 0, 0, 0)\" id=\"HXB_98e63556-895e490f\" stroke=\"rgba(0, 0, 0, 0)\" font-size=\"12\">\n   <rect stroke-width=\"0\" x=\"271\" y=\"449\" width=\"88\" height=\"54\" id=\"svg_5fef159f-70a34a69\"/>\n   <foreignObject x=\"271\" y=\"449\" height=\"54\" width=\"88\" id=\"H-HXB_47551617-12194167\">\n    <BUTTON id=\"B-HXB_206c0bbe-7e6e45fa\" style=\"width: calc(100% - 6px); height: calc(100% - 6px); text-align: center; color: rgb(230, 230, 230); font-size: 12px; font-family: sans-serif; vector-effect: non-scaling-stroke; background-color: rgb(0, 0, 0);\" class=\"md-btn  md-btn-raised\">AUTO/MAN</BUTTON>\n   </foreignObject>\n  </g>\n  <g type=\"svg-ext-html_button\" fill=\"rgba(0, 0, 0, 0)\" id=\"HXB_a3078b6a-45dd4d2c\" stroke=\"rgba(0, 0, 0, 0)\">\n   <rect stroke-width=\"0\" x=\"697.99999\" y=\"431\" width=\"121.00001\" height=\"52\" id=\"svg_22fa5e58-c4644abb\"/>\n   <foreignObject x=\"697.99999\" y=\"431\" height=\"52\" width=\"121.00001\" id=\"H-HXB_d1f7fb13-1cf84dfa\">\n    <BUTTON id=\"B-HXB_39d5098e-9bf941c4\" style=\"width: calc(100% - 6px); height: calc(100% - 6px); text-align: center; color: rgb(230, 230, 230); font-size: 14px; font-family: sans-serif; vector-effect: non-scaling-stroke; background-color: rgb(0, 0, 0);\" class=\"md-btn  md-btn-raised\">RESET</BUTTON>\n   </foreignObject>\n  </g>\n  <text fill=\"#F9F9F9\" stroke-width=\"0\" x=\"350\" y=\"412\" id=\"svg_4eaeb50d-7a2f411b\" font-size=\"17\" font-family=\"sans-serif\" text-anchor=\"middle\" xml:space=\"preserve\" stroke=\"#E6E6E6\" transform=\"matrix(1,0,0,0.6578947603702545,0,145.56577968597412) \">SYSTEM CONTROL</text>\n  <circle data-name=\"P1_Fault_Lamp\" fill=\"#FFFFFF\" stroke=\"#000000\" cx=\"418\" cy=\"213\" r=\"6\" id=\"svg_a246c079-27c54512\"/>\n  <circle data-name=\"P2_Fault_Lamp\" fill=\"#FFFFFF\" stroke=\"#000000\" cx=\"419\" cy=\"302\" r=\"8\" id=\"svg_deb16c00-66cf46e5\"/>\n  <circle data-name=\"Source_Low_Level\" fill=\"#FFFFFF\" stroke=\"#000000\" cx=\"107\" cy=\"377\" r=\"14\" id=\"svg_0a931c1a-88e647d8\"/>\n  <circle data-name=\"Dest_High_Level\" fill=\"#FFFFFF\" stroke=\"#000000\" cx=\"714\" cy=\"211\" r=\"12\" id=\"svg_05922237-f3d341f3\"/>\n  <circle data-name=\"Dest_Low_LEVEL\" fill=\"#FFFFFF\" stroke=\"#000000\" cx=\"716\" cy=\"337\" r=\"12\" id=\"svg_fcc79179-dfd141d3\"/>\n  <circle data-name=\"RUNNING\" fill=\"#FFFFFF\" cx=\"836\" cy=\"132\" r=\"7\" id=\"svg_cc87dabc-4d20448e\" stroke=\"#000000\"/>\n  <circle data-name=\"STOPPED\" fill=\"#FFFFFF\" cx=\"837\" cy=\"154\" r=\"8\" id=\"svg_90948687-f0cd4910\" stroke=\"#000000\"/>\n  <circle data-name=\"BLOCKED\" fill=\"#FFFFFF\" stroke=\"#000000\" cx=\"835\" cy=\"179\" r=\"8\" id=\"svg_3b6839b8-ca7443c6\"/>\n  <circle data-name=\"ALARM\" fill=\"#FFFFFF\" stroke=\"#000000\" cx=\"835\" cy=\"199\" r=\"8\" id=\"svg_491ecfbc-ca834a8b\"/>\n  <circle data-name=\"READY\" fill=\"#FFFFFF\" cx=\"837\" cy=\"103\" r=\"8\" id=\"svg_1942cfe3-3d1644a5\" stroke=\"#000000\"/>\n  <circle data-name=\"System_Running\" fill=\"#FFFFFF\" cx=\"837\" cy=\"131\" r=\"1\" id=\"svg_ea6e4a3f-d11247bb\" stroke=\"#000000\"/>\n  <circle data-name=\"P1 DUTY\" fill=\"#FFFFFF\" stroke=\"#000000\" cx=\"64\" cy=\"69\" r=\"11\" id=\"svg_60d2accb-981d4828\"/>\n  <circle data-name=\"P2 DUTY\" fill=\"#FFFFFF\" stroke=\"#000000\" cx=\"65\" cy=\"100\" r=\"12\" id=\"svg_48956dbc-5e8b4e11\"/>\n  <circle data-name=\"AUTO ENABLED\" fill=\"#FFFFFF\" stroke=\"#000000\" cx=\"66\" cy=\"127\" r=\"11\" id=\"svg_21a9fbd2-e7244a5d\"/>\n  <circle data-name=\"AUTO WAITING\" fill=\"#FFFFFF\" stroke=\"#000000\" cx=\"66\" cy=\"155\" r=\"11\" id=\"svg_3a9ce849-c08a421e\"/>\n  <text fill=\"#F9F9F9\" stroke=\"#000000\" x=\"394\" y=\"571\" id=\"svg_07aca649-078f42c4\" stroke-width=\"0\" font-size=\"12\" font-family=\"sans-serif\" text-anchor=\"middle\" xml:space=\"preserve\">SENSOR SIMULATION PANEL</text>\n  <rect data-name=\"P1 OVERLOAD\" fill=\"#F9F9F9\" stroke=\"#000000\" x=\"288\" y=\"635\" width=\"72\" height=\"36\" id=\"svg_e62b1b55-9b5b4519\"/>\n  <rect data-name=\"SOURCE LOW LEVEL\" fill=\"#F9F9F9\" stroke=\"#000000\" x=\"288\" y=\"590\" width=\"72\" height=\"36\" id=\"svg_ffa1c2de-a3524b7f\"/>\n  <rect data-name=\"DEST LOW\" fill=\"#F9F9F9\" stroke=\"#000000\" x=\"374\" y=\"590\" width=\"72\" height=\"36\" id=\"svg_ca402fef-e9f942ef\"/>\n  <rect data-name=\"DEST HIGH\" fill=\"#F9F9F9\" stroke=\"#000000\" x=\"455\" y=\"588\" width=\"72\" height=\"36\" id=\"svg_cde734fd-1c3e4cae\"/>\n  <rect data-name=\"P2 OVERLOAD\" fill=\"#F9F9F9\" stroke=\"#000000\" x=\"378\" y=\"636\" width=\"72\" height=\"36\" id=\"svg_1658ef36-5b044053\"/>\n  <rect data-name=\"P2 FLOW\" fill=\"#F9F9F9\" stroke=\"#000000\" x=\"291\" y=\"680\" width=\"72\" height=\"36\" id=\"svg_5d05a1a2-c8684e83\"/>\n  <rect data-name=\"P1 FLOW\" fill=\"#F9F9F9\" stroke=\"#000000\" x=\"458\" y=\"635\" width=\"72\" height=\"36\" id=\"svg_73815902-04ae48ef\"/>\n  <text fill=\"#000000\" x=\"319\" y=\"612\" id=\"svg_7bc57c63-6e4e4391\" stroke-width=\"0\" font-size=\"12\" font-family=\"sans-serif\" text-anchor=\"middle\" xml:space=\"preserve\" transform=\"matrix(0.6833333373069763,0,0,1,103.54999870061874,0) \" stroke=\"#000000\">Source low</text>\n  <text fill=\"#000000\" stroke=\"#000000\" x=\"410\" y=\"613\" id=\"svg_c0cdb0b9-ad1642d3\" stroke-width=\"0\" font-size=\"12\" font-family=\"sans-serif\" text-anchor=\"middle\" xml:space=\"preserve\">Dest LOW</text>\n  <text data-name=\"Dest_High_Level\" fill=\"#000000\" x=\"485\" y=\"602\" id=\"svg_ad7fbb5f-ec0f45ba\" stroke-width=\"0\" font-size=\"12\" font-family=\"sans-serif\" text-anchor=\"middle\" xml:space=\"preserve\" stroke=\"#000000\" transform=\"matrix(1.0009996074572947,0,0,1.2387673161637758,7.434977310289671,-133.7991183409945) \">Dest High</text>\n  <text fill=\"#000000\" x=\"336\" y=\"650\" id=\"svg_fe6f43a7-bd484c0d\" stroke-width=\"0\" font-size=\"12\" font-family=\"sans-serif\" text-anchor=\"middle\" xml:space=\"preserve\" transform=\"matrix(0.7082482822015734,0,0,1.0961537799992414,81.55582806696441,-53.40655049517977) \" stroke=\"#000000\">P1 Overload</text>\n  <text fill=\"#000000\" x=\"402\" y=\"654\" id=\"svg_212043ce-ecfe4c73\" stroke-width=\"0\" font-size=\"12\" font-family=\"sans-serif\" text-anchor=\"middle\" xml:space=\"preserve\" transform=\"matrix(0.8831703291378616,0,0,1.2820512395129242,58.52394090549163,-179.19228058187355) \" stroke=\"#000000\">P2 Overload</text>\n  <text fill=\"#000000\" x=\"490\" y=\"648\" id=\"svg_b434d5a0-a43e47e8\" stroke-width=\"0\" font-size=\"12\" font-family=\"sans-serif\" text-anchor=\"middle\" xml:space=\"preserve\" transform=\"matrix(1,0,0,1.324826169060125,0,-198.2901385479758) \" stroke=\"#000000\">P1 Flow</text>\n  <text fill=\"#000000\" x=\"311\" y=\"706\" id=\"svg_664e19f8-2ccb4f08\" stroke-width=\"0\" font-size=\"12\" font-family=\"sans-serif\" text-anchor=\"middle\" xml:space=\"preserve\" transform=\"matrix(0.989467874070229,0,0,1.4615384340286255,12.775490838513903,-326.76921129226685) \" stroke=\"#000000\">P2 Flow</text>\n  <text fill=\"#ECECEC\" stroke=\"#000000\" stroke-width=\"0\" x=\"797\" y=\"110\" id=\"svg_723a91e1-1b57475f\" font-size=\"12\" font-family=\"sans-serif\" text-anchor=\"middle\" xml:space=\"preserve\">READY</text>\n  <text fill=\"#ECECEC\" x=\"797\" y=\"140\" id=\"svg_d533b3cd-e0e94fae\" stroke-width=\"0\" font-size=\"12\" font-family=\"sans-serif\" text-anchor=\"middle\" xml:space=\"preserve\" transform=\"matrix(0.8571428656578064,0,0,0.7692307829856873,115.71427881717682,27.923075258731842) \" stroke=\"#000000\">RUNNING</text>\n  <text fill=\"#ECECEC\" stroke-width=\"0\" x=\"798\" y=\"162\" id=\"svg_c4990084-3b734531\" font-size=\"12\" font-family=\"sans-serif\" text-anchor=\"middle\" xml:space=\"preserve\" transform=\"matrix(1,0,0,0.7692307829856873,0,33.230767250061035) \" stroke=\"#000000\">STOPPED</text>\n  <text fill=\"#ECECEC\" stroke-width=\"0\" x=\"803\" y=\"182\" id=\"svg_4cdf09d5-287e48f8\" font-size=\"12\" font-family=\"sans-serif\" text-anchor=\"middle\" xml:space=\"preserve\" transform=\"matrix(1,0,0,0.8461538553237914,-6,29.307690739631653) \" stroke=\"#000000\">BLOCKED</text>\n  <text fill=\"#ECECEC\" stroke-width=\"0\" x=\"798\" y=\"206\" id=\"svg_506595e2-c26047cc\" font-size=\"12\" font-family=\"sans-serif\" text-anchor=\"middle\" xml:space=\"preserve\" transform=\"matrix(1,0,0,0.8333333134651184,0,32.50000387430191) \" stroke=\"#000000\">ALARM</text>\n  <text fill=\"#ECECEC\" stroke=\"#000000\" stroke-width=\"0\" x=\"679\" y=\"216\" id=\"svg_c476056c-77e94150\" font-size=\"12\" font-family=\"sans-serif\" text-anchor=\"middle\" xml:space=\"preserve\">HIGH</text>\n  <text fill=\"#ECECEC\" stroke-width=\"0\" x=\"682\" y=\"340\" id=\"svg_b7a23c55-79a54755\" font-size=\"12\" font-family=\"sans-serif\" text-anchor=\"middle\" xml:space=\"preserve\" transform=\"matrix(1.0274725661718804,0,0,0.7142857313156128,-21.327866236096085,97.71427989006042) \" stroke=\"#000000\">LOW</text>\n  <text fill=\"#ECECEC\" stroke-width=\"0\" x=\"76\" y=\"379\" id=\"svg_3e4915ed-c5514359\" font-size=\"12\" font-family=\"sans-serif\" text-anchor=\"middle\" xml:space=\"preserve\" transform=\"matrix(0.6385542154312134,0,0,1.076923131942749,12.650602459907532,-29.307713270187378) \" stroke=\"#000000\">SOURCE LOW</text>\n  <text fill=\"#ECECEC\" x=\"131\" y=\"73\" id=\"svg_93562c6c-934d40a5\" stroke-width=\"0\" font-size=\"12\" font-family=\"sans-serif\" text-anchor=\"middle\" xml:space=\"preserve\" transform=\"matrix(0.692307710647583,0,0,0.7142857313156128,4.615384340286255,18.57142746448517) \" stroke=\"#000000\">P1 DUTY</text>\n  <text fill=\"#ECECEC\" x=\"100\" y=\"102\" id=\"svg_a7172981-a3ff4df3\" stroke-width=\"0\" font-size=\"12\" font-family=\"sans-serif\" text-anchor=\"middle\" xml:space=\"preserve\" transform=\"matrix(0.75,0,0,0.9134615547955036,28,4.75961384922266) \" stroke=\"#000000\">P2 DUTY</text>\n  <text fill=\"#ECECEC\" x=\"114\" y=\"125\" id=\"svg_029ce729-454e40aa\" stroke-width=\"0\" font-size=\"12\" font-family=\"sans-serif\" text-anchor=\"middle\" xml:space=\"preserve\" transform=\"matrix(0.8469449521841881,0,0,0.46428573592787725,20.91590921891809,73.4761876155223) \" stroke=\"#000000\">AUTO ENABLE</text>\n  <text fill=\"#ECECEC\" x=\"77\" y=\"136\" id=\"svg_6a545cb2-a3a94b32\" stroke-width=\"0\" font-size=\"12\" font-family=\"sans-serif\" text-anchor=\"middle\" xml:space=\"preserve\" transform=\"matrix(0.6282051389033966,0,0,0.7794871968081871,61.83332991600051,47.34871591910341) \" stroke=\"#000000\">AUTO WAITING</text>\n  <g data-name=\"progress_3\" stroke=\"null\" font-family=\"sans-serif\" font-size=\"17\" type=\"svg-ext-gauge_progress\" id=\"GXP_af274089-763d4c63\">\n   <rect stroke=\"null\" fill=\"#F9F9F9\" height=\"184.00001\" width=\"91\" y=\"198\" x=\"155.00001\" id=\"A-GXP_ae9624ca-5dca48e0\"/>\n   <rect stroke=\"null\" fill=\"#002060ff\" height=\"92\" width=\"91\" y=\"290\" x=\"155.00001\" id=\"B-GXP_82caa00b-8bb7477f\"/>\n   <foreignObject font-size=\"17\" id=\"H-GXP_4908faee-656e491d\" width=\"91\" height=\"184.00001\" y=\"198\" x=\"155.00001\"/>\n  </g>\n  <g data-name=\"progress_4\" stroke=\"null\" font-family=\"sans-serif\" font-size=\"17\" type=\"svg-ext-gauge_progress\" id=\"GXP_8179ae28-dcaf4a76\">\n   <rect stroke=\"null\" fill=\"#F9F9F9\" height=\"182.99999\" width=\"90.00001\" y=\"199\" x=\"555.99999\" id=\"A-GXP_69c90278-44394fde\"/>\n   <rect stroke=\"null\" fill=\"#002060ff\" height=\"91.5\" width=\"90.00001\" y=\"290.49999\" x=\"555.99999\" id=\"B-GXP_03b29874-d138427d\"/>\n   <foreignObject font-size=\"17\" id=\"H-GXP_bf9fab71-3c28439d\" width=\"90.00001\" height=\"182.99999\" y=\"199\" x=\"555.99999\"/>\n  </g>\n  <g id=\"HXB_1aaf5a14-253344d2\" type=\"svg-ext-html_button\" fill=\"rgba(0, 0, 0, 0)\" stroke=\"rgba(0, 0, 0, 0)\">\n   <rect stroke-width=\"0\" x=\"584.00001\" y=\"430\" width=\"114\" height=\"56\" id=\"svg_bc32a40f-872d4471\"/>\n   <foreignObject x=\"584.00001\" y=\"430\" height=\"56\" width=\"114\" id=\"H-HXB_c45ae5eb-c2f84e99\">\n    <BUTTON style=\"width: calc(100% - 6px); height: calc(100% - 6px); text-align: center; background-color: rgb(0, 0, 0); color: rgb(238, 236, 225); font-size: 14px; font-family: sans-serif; vector-effect: non-scaling-stroke;\" class=\"md-btn  md-btn-raised\" id=\"B-HXB_c45ae5eb-c2f84e99\">Reset Simulation</BUTTON>\n   </foreignObject>\n  </g>\n  <g id=\"HXB_f4111122-000747b9\" type=\"svg-ext-html_button\" fill=\"rgba(0, 0, 0, 0)\" stroke=\"rgba(0, 0, 0, 0)\">\n   <rect stroke-width=\"0\" x=\"377\" y=\"449\" width=\"107\" height=\"56\" id=\"svg_12ebd9aa-02114d84\" stroke=\"null\"/>\n   <foreignObject x=\"377\" y=\"449\" height=\"56\" width=\"107\" id=\"H-HXB_30e2b1a8-495c4fb5\">\n    <BUTTON style=\"width: calc(100% - 6px); height: calc(100% - 6px); text-align: center; background-color: rgb(0, 0, 0); color: rgb(238, 236, 225); font-size: 14px; font-family: sans-serif; vector-effect: non-scaling-stroke;\" class=\"md-btn  md-btn-raised\" id=\"B-HXB_30e2b1a8-495c4fb5\">AUTO/MANUAL</BUTTON>\n   </foreignObject>\n  </g>\n  <g data-name=\"output_1\" id=\"VAL_482b8b0e-afca448d\" type=\"svg-ext-value\" fill=\"#eeece1ff\" stroke=\"#eeece1ff\" font-size=\"24\" stroke-width=\"0\" font-family=\"sans-serif\" text-anchor=\"middle\">\n   <text id=\"VAL_0832de59-895045df\" fill=\"#000000\" stroke=\"#eeece1ff\" font-size=\"24\" stroke-width=\"0\" font-family=\"sans-serif\" text-anchor=\"middle\" xml:space=\"preserve\" x=\"202\" y=\"207\">##.##</text>\n  </g>\n  <g data-name=\"output_2\" id=\"VAL_408bebcb-cdba4671\" type=\"svg-ext-value\" fill=\"#eeece1ff\" stroke=\"#eeece1ff\" font-size=\"24\" stroke-width=\"0\" font-family=\"sans-serif\" text-anchor=\"middle\">\n   <text id=\"VAL_df805629-337e40bc\" fill=\"#000000\" stroke=\"#eeece1ff\" font-size=\"24\" stroke-width=\"0\" font-family=\"sans-serif\" text-anchor=\"middle\" xml:space=\"preserve\" x=\"600\" y=\"206\">##.##</text>\n  </g>\n  <text fill=\"#eeece1ff\" stroke=\"#000000\" x=\"419\" y=\"81\" id=\"svg_353da799-b896407a\" stroke-width=\"0\" font-size=\"19\" font-family=\"sans-serif\" text-anchor=\"middle\" xml:space=\"preserve\">PLC&amp;SCADA- Automated Water Management</text>\n </g>\n</svg>",
+        "type": "svg",
+        "property": {
+          "events": [],
+          "actions": []
+        }
+      }
+    ],
+    "layout": {
+      "autoresize": false,
+      "start": "v_112474a912-312111",
+      "navigation": {
+        "mode": "over",
+        "type": "block",
+        "bkcolor": "#F4F5F7",
+        "fgcolor": "#1D1D1D",
+        "logo": false
+      },
+      "header": {
+        "bkcolor": "#ffffff",
+        "fgcolor": "#000000",
+        "height": 46,
+        "buttonHeight": 36,
+        "fontSize": 13,
+        "itemsAnchor": "left"
+      },
+      "showdev": true,
+      "inputdialog": "false",
+      "hidenavigation": false,
+      "theme": "",
+      "loginonstart": false,
+      "loginoverlaycolor": "none",
+      "show_connection_error": true,
+      "customStyles": ""
+    }
+  },
+  "recipes": [],
+  "ar": {
+    "enabled": false,
+    "markers": []
+  },
+  "version": "1.00",
+  "server": {
+    "id": "0",
+    "name": "FUXA Server",
+    "type": "FuxaServer",
+    "property": {},
+    "polling": 1000
+  }
+}
