@@ -114,3 +114,8 @@ Completed and functionally tested in a software-based simulation environment.
 - PLC and SCADA communication verified
 
 Final regression testing was selective. Physical commissioning and industrial safety certification are outside the project scope.
+## Project Demonstration
+
+Watch the system in operation, including automatic water transfer, filling stop at 80%, pump alternation, fault failover, dry-run protection, and simulation reset.
+
+[Watch the Project Demonstration Video](Smart_Dual_Pump_Portfolio_Demo.mp4)
