@@ -122,3 +122,6 @@ Watch the system in operation, including automatic water transfer, filling stop 
 ## Project Demonstration
 
 [Download and Watch the Project Demonstration Video](./Smart_Dual_Pump_Portfolio_Demo.mov?raw=true)
+## PLC Source Code
+
+[View or Download PLCopen XML Source Code](./smart_Dual_pump_control.xml)
