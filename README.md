@@ -37,7 +37,7 @@ Modbus TCP	Industrial communication
 System Specifications
 
 * 53 Ladder Logic rungs
-* 64 PLC variables
+* 65 PLC variables
 * 20 ms PLC cycle time
 * 1000 ms SCADA polling interval
 * 19 functional test scenarios completed during development
