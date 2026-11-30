@@ -99,3 +99,6 @@ This project was developed as a personal engineering portfolio project in a soft
 
 ### Simulation Reset
 ![Simulation Reset](07_simulation_reset.png)
+## Engineering Documentation
+
+[Download the Full Engineering Project Report (PDF)](Smart_Dual_Pump_Engineering_Report.pdf)
