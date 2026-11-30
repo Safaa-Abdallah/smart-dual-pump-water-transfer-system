@@ -1,2 +1,79 @@
 # smart-dual-pump-water-transfer-system
 PLC-based dual-pump water transfer system featuring automatic pump alternation, fault failover, equipment protection, SCADA visualization, and Modbus TCP integration.
+Smart Dual-Pump Water Transfer System
+
+Industrial Automation | PLC Programming | HMI/SCADA | Process Simulation
+
+Project Overview
+
+A PLC-based industrial automation project designed to simulate intelligent water transfer between two tanks using a dual-pump duty/standby configuration.
+
+The system integrates automatic control, fault management, equipment protection, and real-time SCADA visualization through Modbus TCP communication.
+
+Key Features
+
+* Manual and automatic pump operation
+* Automatic pump alternation
+* Automatic failover to the standby pump
+* Dry-run protection
+* Motor overload protection
+* Flow failure detection using TON timers
+* Pump command interlocking
+* Alarm management and fault reset
+* Prevention of unintended restart
+* Dynamic water-level simulation
+* Automatic and manual sensor selection
+* Simulation reset functionality
+
+Technologies Used
+
+Technology	Application
+OpenPLC Editor	PLC programming
+OpenPLC Runtime	Control logic execution
+FUXA SCADA	HMI and process visualization
+Ladder Diagram (LD)	IEC 61131-3 programming
+Modbus TCP	Industrial communication
+
+System Specifications
+
+* 53 Ladder Logic rungs
+* 64 PLC variables
+* 20 ms PLC cycle time
+* 1000 ms SCADA polling interval
+* 19 functional test scenarios completed during development
+
+Automatic Level Control
+
+Parameter	Design Threshold
+Source tank low level	10%
+Destination tank low level	20%
+Destination tank high level	80%
+Flow failure timeout	5 seconds
+
+System Architecture
+
+Operator → FUXA SCADA ↔ Modbus TCP ↔ OpenPLC Runtime ↔ Simulated Process
+
+Project Documentation
+
+The engineering report covers system architecture, control philosophy, PLC programming, Modbus address mapping, fault handling, SCADA visualization, and functional test results.
+
+Repository Structure
+
+* PLC — OpenPLC project files
+* SCADA — FUXA project files
+* Documentation — Engineering report
+* Screenshots — Operating conditions and fault scenarios
+* README.md — Project overview
+
+Project Status
+
+Core control logic and SCADA integration implemented. Functional testing completed across development stages. Final verification of the automatic filling stop threshold is pending.
+
+Skills Demonstrated
+
+PLC Programming · Ladder Logic · Industrial Automation · HMI/SCADA Development · Modbus TCP · Process Simulation · Troubleshooting · Functional Testing
+
+Project Scope
+
+This project was developed as a personal engineering portfolio project in a software-based simulation environment. No physical industrial equipment was used.
