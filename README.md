@@ -68,7 +68,7 @@ Repository Structure
 
 Project Status
 
-Core control logic and SCADA integration implemented. Functional testing completed across development stages. Final verification of the automatic filling stop threshold is pending.
+Core control logic and SCADA integration implemented. Functional testing completed across development stages. Final verification of the automatic filling stop threshold is done.
 
 Skills Demonstrated
 
@@ -106,7 +106,7 @@ This project was developed as a personal engineering portfolio project in a soft
 Completed and functionally tested in a software-based simulation environment.
 
 - 53 Ladder Logic rungs
-- 64 PLC variables
+- 65 PLC variables
 - 19 successful functional test scenarios during development
 - Final automatic filling stop verified at 80%
 - Source tank remaining level: 20%
