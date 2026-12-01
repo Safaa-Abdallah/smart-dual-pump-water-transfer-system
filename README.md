@@ -130,4 +130,4 @@ The FUXA SCADA project includes the HMI layout, Modbus TCP configuration, tag ma
 The final configuration was statically reviewed. Runtime validation after the final HMI corrections is pending.
 ## Engineering Documentation
 
-[Download the Full Engineering Report (PDF)](./Smart_Dual_Pump_Engineering_Report%202.pdf)
+[Download the Full Engineering Report (PDF)](./Smart_Dual_Pump_Engineering_Report%202.pdf?raw=true)
